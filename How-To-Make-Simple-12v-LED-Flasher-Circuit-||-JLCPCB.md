@@ -6,7 +6,6 @@ Order Now - https://jlcpcb.com
 
 In This Video, We Are Going To Show You Making A Simple 12v Led Flasher Circuit Without IC & Relay. It Is A Very Cheap Electronics Circuit. You Can Make This Led Flasher Circuit At Home Easily & You Can Use This Circuit As Like School Project, College Project Or Any Other Electronics Project. To Make This Led Flasher/ Chase Circuit, You Don't Need Any Kind Of IC & Relay. 
 
-To Watch Full Videos, You Can Click [Here](https://www.youtube.com/watch?v=_k1hn81VwFg).
 
 To Make This Simple 12v Led Flasher Circuit, You Might Need Some Electronics Component. 
 Those Component List Have To Been Given Below.
